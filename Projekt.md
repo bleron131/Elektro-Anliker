@@ -9,18 +9,13 @@
 - Telefonnummer nur klein im Footer, nicht anklickbar
 - Gut und übernommen: Kabelfoto (Gelb/Violett) als Markenbild, die beiden Porträts, die Fachtexte zu SiNa und NIV
 
-## Konzept (Version 4, «Kabelbeschriftung»)
-Frühere Versionen: V1 zu sehr KI-Template, V2 zu ruhig, V3 mit Aufklapp-Liste, die nach KI aussah. V4 ist eine neue Richtung:
-
-- Farben aus dem Kabelfoto: Violett #2C1F3D als Hauptfarbe, Hellgrau #ECEBE5, Text #1D1726, Grau #5F5868, Kabelgelb #D9DF3C nur als Akzent
-- Schriften: Archivo sehr schmal, fett, in Grossbuchstaben für Titel (wie die Aufschrift auf einem Kabel); Newsreader (Serif) für den Fliesstext
-  - https://fontsource.org/fonts/archivo · https://fontsource.org/fonts/newsreader (SIL OFL, Lizenzen in `fonts/`)
-- Hero: Foto oben, violettes Band unten mit «ANLIKER» über die volle Breite; die Buchstaben kommen einzeln hoch
-- Leistungen als versetztes Verzeichnis in vier Spalten
-- Sicherheitskontrolle auf Violett mit grossem «SiNa» in Gelb
-- Schwarz-weisse Porträts, farbig beim Darüberfahren
-- Telefonnummer als grösstes Element im Kontakt; Anrufleiste auf dem Handy
-- Abweichung vom Masterprompt: Navigation auf hellem Balken statt transparent, weil sie über dem dunklen Kabel unlesbar war
+## Konzept (Version 5)
+Vorbild war die Wirkung der drei-A-Architekten-Seite: ruhig, viel Weissraum, grosse Satzschreibung, feine Linien.
+- **Hero:** bildschirmfüllend, das eigene Kabelfoto violett abgedunkelt (fest ins Bild gerechnet), transparente Navigation, ein Titel «Installieren, prüfen, instand halten.», unten rechts «Elektriker in Zürich und Flaach».
+- **Navigation:** transparent auf dem Bild, nach dem Hero hell; Unterstrich für den aktuellen Abschnitt; Telefonnummer rechts nach einer feinen Trennlinie.
+- **Abschnitte:** Intro (Label links, Text rechts), Leistungen als Zeilen (Name, Text, Liste), Sicherheitskontrolle auf Steingrau mit Faktentabelle, Vater und Sohn asymmetrisch mit Zitat, Kontakt dunkel mit Karten.
+- **Schrift:** nur Archivo (lokal, SIL OFL). **Farben:** #F7F6F1, #1D1726, #2C1F3D, #ECEBE5, Akzent #D9DF3C.
+- **Bewegung:** Titelzeilen steigen hoch, Bild zoomt leicht, Porträts werden aufgedeckt, Inhalte blenden beim Scrollen ein; alles aus bei reduzierter Bewegung.
 
 ## Dateien
 `index.html`, `impressum.html`, `datenschutz.html`, `css/style.css`, `js/boot.js`, `js/main.js`, `fonts/`, `img/`, `_headers` (Netlify), `.htaccess` (Apache).
@@ -28,7 +23,7 @@ Lokal: `index.html` öffnen. Netlify liest `_headers`, Apache liest `.htaccess` 
 
 ## Bildquellen
 Alle Bilder stammen von der bestehenden Website, nur für die Präsentation des Entwurfs. Vor einer Veröffentlichung Freigabe einholen.
-- `img/hero-*.webp` · https://www.elektro-anliker.ch/assets/images/kabel_gelb.png
+- `img/hero-v-*.webp` · https://www.elektro-anliker.ch/assets/images/kabel_gelb.png (violett abgedunkelt)
 - `img/peter-anliker.webp` · https://www.elektro-anliker.ch/assets/images/csm_Anliker_Peter_00606d0142.jpg
 - `img/andreas-anliker.webp` · https://www.elektro-anliker.ch/assets/images/andreas_anliker_portrait2023.jpg
 

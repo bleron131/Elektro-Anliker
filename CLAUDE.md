@@ -41,8 +41,8 @@ Nie anbieten, persönlich vorbeizukommen.
 - **Was:** Elektriker, Vater (Peter, Lehrer STFW) und Sohn (Andreas). Starkstrom, Telefon, EDV, TV/Multimedia, periodische Sicherheitskontrollen (SiNa nach NIV)
 - **Zielgruppe:** Hausbesitzer und Verwaltungen (SiNa-Aufforderung der Netzbetreiberin), Private und Gewerbe mit Installationsbedarf
 - **Seiten:** One-Pager (Hero, Betrieb, Leistungen, Prüfung, Über uns, Kontakt) + Impressum + Datenschutz
-- **Design (V4, «Kabelbeschriftung»):** Violett vom Kabel #2C1F3D als Hauptfarbe, Hellgrau #F7F6F1, Text #1D1726, Kabelgelb #D9DF3C nur als Akzent. Titel in Archivo sehr schmal, fett, Grossbuchstaben; Fliesstext Newsreader (Serif). Hero: Foto oben, violettes Band mit «ANLIKER» über die volle Breite. SiNa-Abschnitt kabelgelb, Porträts farbig, Kontakt mit lokalen OSM-Kartenbildern, die Google Maps öffnen. Beides lokal
-- **Feedback:** V1 (Riesentitel mit Farbpunkt, Mono-Nummern-Labels, Neongelb, Schalter-Gag) wirkte zu sehr nach KI; Aufklapp-Liste mit Plus-Zeichen ebenfalls. Solche Muster vermeiden
+- **Design (V5, im Geist von drei A Architekten):** Bildschirmfüllendes Hero mit violett abgedunkeltem Kabelfoto, transparente Navigation, Titel «Installieren, prüfen, instand halten.» in Satzschreibung. Farben: Papier #F7F6F1, Text #1D1726, Violett #2C1F3D (Hero, Kontakt), Stein #ECEBE5 (Sicherheitskontrolle), Kabelgelb #D9DF3C nur als Akzent (Anrufleiste, Kartenpunkt). Nur Archivo (lokal). Abschnittsköpfe: Titel links, kleines Label rechts, feine Linie darunter; Leistungen als Zeilen im 12er-Raster; Porträts asymmetrisch; Kontakt dunkel mit OSM-Kartenbildern, die Google Maps öffnen
+- **Feedback:** V1 (Riesentitel mit Farbpunkt, Mono-Nummern-Labels, Neongelb, Schalter-Gag) wirkte zu sehr nach KI; Aufklapp-Liste mit Plus-Zeichen ebenfalls. V4 (schmale Grossbuchstaben, «ANLIKER»-Band) wirkte gedrängt. Vorbild, das gefallen hat: drei-A-Architekten-Seite (ruhig, viel Luft, grosse Satzschreibung)
 - **Sprache:** Deutsch (Schweiz, ss statt ß)
 - **Status:** Demo-Entwurf von Bleron Mustafa (noindex), nicht die offizielle Website
 

@@ -1,59 +1,26 @@
-/* Elektro Peter Anliker AG – Vorschau V4, Demo-Entwurf von Bleron Mustafa */
+/* Elektro Peter Anliker AG – Demo-Entwurf von Bleron Mustafa, nicht die offizielle Website */
 (function () {
   'use strict';
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var head = document.getElementById('kopf');
   var hero = document.querySelector('.hero');
-  var photo = document.querySelector('.hero-photo img');
-  var callbar = document.querySelector('.callbar');
+  var heroImg = document.querySelector('.hero-img img');
 
-  /* Buchstaben des Namens einzeln (nur textContent) */
-  var letters = document.querySelector('.hero-letters');
-  if (letters && !reduce) {
-    var word = letters.textContent;
-    letters.textContent = '';
-    for (var i = 0; i < word.length; i++) {
-      var l = document.createElement('span');
-      l.className = 'l';
-      l.textContent = word.charAt(i);
-      l.style.setProperty('--i', i);
-      letters.appendChild(l);
-    }
-  }
-
-  /* Name füllt die Breite genau aus */
-  var heroWord = document.querySelector('.hero-word');
-  function fit() {
-    if (!heroWord || !letters) return;
-    heroWord.style.setProperty('--fit', '100px');
-    var avail = heroWord.clientWidth;
-    var w = letters.scrollWidth;
-    var size = 100 * avail / w * 0.995;
-    var max = window.innerHeight * 0.46;
-    heroWord.style.setProperty('--fit', Math.min(size, max).toFixed(1) + 'px');
-  }
-  fit();
-  window.addEventListener('resize', fit);
-  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
-
-  /* Scrollen: Kopfzeile, Foto-Zoom, Anrufleiste */
+  /* Kopfzeile: transparent über dem Bild, hell danach; leichter Zoom des Bildes */
   var ticking = false;
   function update() {
     ticking = false;
     var y = window.scrollY;
-    if (head) head.classList.toggle('is-solid', y > 24);
-    if (hero) {
-      var h = hero.offsetHeight;
-      if (photo && !reduce) {
-        var p = Math.min(y / h, 1);
-        photo.style.setProperty('--hs', (1.06 - p * 0.06 + p * p * 0.1).toFixed(4));
-      }
-
+    var limit = hero ? hero.offsetHeight - head.offsetHeight : -1;
+    if (head) head.classList.toggle('is-solid', y > limit);
+    if (hero && heroImg && !reduce && y < hero.offsetHeight) {
+      heroImg.style.setProperty('--hs', (1 + y / hero.offsetHeight * 0.08).toFixed(4));
     }
   }
   window.addEventListener('scroll', function () {
     if (!ticking) { ticking = true; window.requestAnimationFrame(update); }
   }, { passive: true });
+  window.addEventListener('resize', update);
   update();
 
   /* Menü */
@@ -85,14 +52,33 @@
     });
   }
 
-  /* Einblenden */
-  var items = document.querySelectorAll('.reveal');
+  /* Aktiver Abschnitt in der Navigation */
+  var navLinks = document.querySelectorAll('.head-nav a[href^="#"]');
+  if ('IntersectionObserver' in window && navLinks.length) {
+    var spy = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        navLinks.forEach(function (a) {
+          var on = a.getAttribute('href') === '#' + en.target.id;
+          a.classList.toggle('is-here', on);
+          if (on) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current');
+        });
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    navLinks.forEach(function (a) {
+      var t = document.getElementById(a.getAttribute('href').slice(1));
+      if (t) spy.observe(t);
+    });
+  }
+
+  /* Einblenden beim Scrollen */
+  var items = document.querySelectorAll('.reveal, .frame');
   if ('IntersectionObserver' in window && !reduce) {
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (en) {
         if (en.isIntersecting) { en.target.classList.add('is-in'); io.unobserve(en.target); }
       });
-    }, { rootMargin: '0px 0px -10% 0px' });
+    }, { rootMargin: '0px 0px -12% 0px' });
     items.forEach(function (el) { io.observe(el); });
   } else {
     items.forEach(function (el) { el.classList.add('is-in'); });

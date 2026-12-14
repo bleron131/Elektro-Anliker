@@ -20,11 +20,14 @@
 <a class="skip" href="#inhalt">Zum Inhalt springen</a>
 
 <header class="head" id="kopf">
-  <a class="head-name" href="index.html">Elektro Peter Anliker AG</a>
+  <a class="brand" href="index.html" aria-label="Elektro Peter Anliker AG, zur Startseite">
+    <span class="brand-name">Anliker</span>
+    <span class="brand-sub">Elektro Peter Anliker AG</span>
+  </a>
   <nav class="head-nav" aria-label="Hauptnavigation">
     <a href="#leistungen">Leistungen</a>
     <a href="#kontrolle">Sicherheitskontrolle</a>
-    <a href="#familie">Über uns</a>
+    <a href="#betrieb">Betrieb</a>
     <a href="#kontakt">Kontakt</a>
   </nav>
   <a class="head-tel" href="tel:+41443213462">044 321 34 62</a>
@@ -33,46 +36,59 @@
 
 <dialog class="menu" id="menu" aria-label="Menü">
   <div class="menu-in">
-    <button class="menu-close" type="button">Schliessen</button>
+    <div class="menu-top">
+      <span class="brand-name">Anliker</span>
+      <button class="menu-close" type="button">Schliessen</button>
+    </div>
     <nav aria-label="Menü">
       <a href="#leistungen">Leistungen</a>
-      <a href="#kontrolle">Kontrolle</a>
-      <a href="#familie">Über uns</a>
+      <a href="#kontrolle">Sicherheitskontrolle</a>
+      <a href="#betrieb">Betrieb</a>
       <a href="#kontakt">Kontakt</a>
     </nav>
-    <a class="menu-tel" href="tel:+41443213462">044 321 34 62</a>
+    <div class="menu-foot">
+      <span class="label">24-Stunden-Service</span>
+      <a href="tel:+41443213462">044 321 34 62</a>
+    </div>
   </div>
 </dialog>
 
 <main id="inhalt">
 
   <section class="hero" aria-labelledby="titel">
-    <div class="hero-photo">
-      <picture>
-        <source media="(max-width: 700px)" srcset="img/hero-mobil.webp" width="700" height="996">
-        <img src="img/hero-1500.webp" srcset="img/hero-1000.webp 1000w, img/hero-1500.webp 1500w" sizes="100vw" width="1500" height="996" alt="Gelbe und violett-schwarze Elektrokabel, ineinander verschlungen" fetchpriority="high">
-      </picture>
-    </div>
-    <div class="hero-band">
-      <h1 id="titel" class="hero-word"><span class="visually-hidden">Elektro Peter </span><span class="hero-letters" aria-hidden="true">Anliker</span><span class="visually-hidden"> AG, Elektriker in Zürich und Flaach</span></h1>
+    <picture class="hero-img">
+      <source media="(max-width: 700px)" srcset="img/hero-v-mobil.webp" width="700" height="996">
+      <img src="img/hero-v-1500.webp" srcset="img/hero-v-1000.webp 1000w, img/hero-v-1500.webp 1500w" sizes="100vw" width="1500" height="996" alt="Gelbe und violette Elektrokabel, ineinander verschlungen" fetchpriority="high">
+    </picture>
+    <div class="hero-in wrap">
+      <h1 id="titel" class="hero-title">
+        <span class="line"><span>Installieren,</span></span>
+        <span class="line"><span>prüfen,</span></span>
+        <span class="line"><span>instand halten.</span></span>
+      </h1>
+      <p class="hero-note"><span class="rule" aria-hidden="true"></span>Elektriker in Zürich und Flaach</p>
     </div>
   </section>
 
-  <section class="opening wrap" aria-label="Betrieb">
-    <p class="opening-text reveal">Ein Familienbetrieb, Vater und Sohn. Wir beraten, planen und installieren – vom einzelnen Schalter bis zum Anschluss der Industriemaschine. Und wir prüfen, ob Ihre Anlage sicher ist.</p>
-    <blockquote class="opening-quote reveal">
-      <p>«Elektrische Anlagen werden nicht im eigentlichen Sinne gewartet. Sie funktionieren unauffällig über viele Jahre – vorausgesetzt, Planung und Ausführung kommen aus sachkundiger Hand.»</p>
-      <footer>Aus Erfahrung</footer>
-    </blockquote>
+  <section class="intro wrap" aria-label="Über den Betrieb">
+    <p class="label reveal">Elektro Peter Anliker AG<br>Zürich · Flaach</p>
+    <div class="intro-text">
+      <p class="lead reveal">Ein Familienbetrieb, Vater und Sohn. Wir beraten, planen und installieren – vom einzelnen Schalter bis zum Anschluss der Industriemaschine. Und wir prüfen, ob Ihre Anlage sicher ist.</p>
+      <a class="more reveal" href="#leistungen">Leistungen ansehen <span aria-hidden="true">→</span></a>
+    </div>
   </section>
 
-  <section class="work wrap" id="leistungen" aria-labelledby="leistungen-titel">
-    <h2 id="leistungen-titel" class="big reveal">Leistungen</h2>
-    <div class="work-table">
-      <div class="work-col reveal">
-        <h3>Starkstrom</h3>
-        <p>Licht-, Kraft- und Wärmeinstallationen in Wohn-, Gewerbe- und Industriebauten. Neubau, Umbau, auch denkmalgeschützte Räume.</p>
-        <ul>
+  <section class="services wrap" id="leistungen" aria-labelledby="leistungen-titel">
+    <div class="sec-head">
+      <h2 id="leistungen-titel" class="sec-title reveal">Leistungen</h2>
+      <p class="sec-count label reveal">Vier Bereiche</p>
+    </div>
+
+    <ol class="svc-list">
+      <li class="svc reveal">
+        <h3 class="svc-name">Starkstrom</h3>
+        <p class="svc-text">Licht-, Kraft- und Wärmeinstallationen in Wohn-, Gewerbe- und Industriebauten. Neubau, Umbau, auch denkmalgeschützte Räume.</p>
+        <ul class="svc-items">
           <li>Service und Unterhalt</li>
           <li>Rohr- und Kabelverlegung</li>
           <li>Sicherungsverteilungen</li>
@@ -80,84 +96,110 @@
           <li>Maschinen- und Geräteanschlüsse</li>
           <li>Kontrollen nach NIV</li>
         </ul>
-      </div>
-      <div class="work-col reveal">
-        <h3>Telefon</h3>
-        <p>Telefonanlagen für Unternehmen und Privathaushalte: schnurlose Geräte, Türsprechstelle, Warteschlaufe, Voicemail.</p>
-        <ul>
+      </li>
+      <li class="svc reveal">
+        <h3 class="svc-name">Telefon</h3>
+        <p class="svc-text">Telefonanlagen für Unternehmen und Privathaushalte: schnurlose Geräte, Türsprechstelle, Warteschlaufe, Voicemail.</p>
+        <ul class="svc-items">
           <li>Verkauf und Beratung</li>
           <li>Telefonanlagen</li>
           <li>Notrufanlagen</li>
           <li>Wartung</li>
         </ul>
-      </div>
-      <div class="work-col reveal">
-        <h3>EDV</h3>
-        <p>Strukturierte Verkabelung mit Reserven für die nächsten zehn bis fünfzehn Jahre.</p>
-        <ul>
+      </li>
+      <li class="svc reveal">
+        <h3 class="svc-name">EDV</h3>
+        <p class="svc-text">Strukturierte Verkabelung mit Reserven für die nächsten zehn bis fünfzehn Jahre.</p>
+        <ul class="svc-items">
           <li>Planung und Installation</li>
           <li>Rackaufschaltungen</li>
           <li>Erweiterung und Umrüstung</li>
           <li>Prüfung und Reparatur</li>
         </ul>
-      </div>
-      <div class="work-col reveal">
-        <h3>TV und Multimedia</h3>
-        <p>Jede Steckdose wird gemessen – für ein sauberes, klares Bild.</p>
-        <ul>
+      </li>
+      <li class="svc reveal">
+        <h3 class="svc-name">TV und Multimedia</h3>
+        <p class="svc-text">Jede Steckdose wird gemessen – für ein sauberes, klares Bild.</p>
+        <ul class="svc-items">
           <li>Kabel-TV</li>
           <li>Sat-TV</li>
           <li>Audio</li>
           <li>Beamer und Projektion</li>
         </ul>
+      </li>
+    </ol>
+  </section>
+
+  <section class="check" id="kontrolle" aria-labelledby="kontrolle-titel">
+    <div class="wrap check-in">
+      <div class="sec-head">
+        <h2 id="kontrolle-titel" class="sec-title reveal">Sicherheits&shy;kontrolle</h2>
+        <p class="sec-count label reveal">SiNa nach NIV</p>
+      </div>
+      <div class="check-grid">
+        <p class="check-lead reveal">Die Netzbetreiberin verlangt einen Sicherheitsnachweis für Ihre Elektroinstallation? Wir führen die periodische Kontrolle durch – seit 20 Jahren, bei Gebäuden aller Art.</p>
+        <dl class="facts reveal">
+          <div><dt>Wann</dt><dd>Je nach Zweck und Nutzung des Gebäudes alle 1, 5, 10 oder 20 Jahre</dd></div>
+          <div><dt>Vor Ort</dt><dd>Wir prüfen die bestehende Anlage</dd></div>
+          <div><dt>Bei Mängeln</dt><dd>Protokoll für Ihren Elektroinstallateur</dd></div>
+          <div><dt>Ohne Mängel</dt><dd>Wir stellen den SiNa aus, eine Kopie geht an die Netzbetreiberin</dd></div>
+        </dl>
+        <p class="check-cta reveal"><a class="more" href="mailto:elektro-anliker@bluewin.ch?subject=Anfrage%20Sicherheitskontrolle%20(SiNa)">Kontrolle anfragen <span aria-hidden="true">→</span></a></p>
       </div>
     </div>
   </section>
 
-  <section class="control" id="kontrolle" aria-labelledby="kontrolle-titel">
-    <div class="wrap">
-      <h2 id="kontrolle-titel" class="big big-light reveal">SiNa</h2>
-      <div class="control-grid">
-        <p class="control-lead reveal">Die Netzbetreiberin verlangt einen <em>Sicherheitsnachweis</em> für Ihre Elektroinstallation? Wir führen die periodische Kontrolle nach NIV durch – seit 20 Jahren, bei Gebäuden aller Art.</p>
-        <ol class="control-steps">
-          <li class="reveal"><h3>Kontrolle vor Ort</h3><p>Wir prüfen die bestehende Anlage. Je nach Zweck und Nutzung des Gebäudes ist das alle 1, 5, 10 oder 20 Jahre fällig.</p></li>
-          <li class="reveal"><h3>Mängelprotokoll</h3><p>Finden wir Mängel, erhalten Sie ein Protokoll für Ihren Elektroinstallateur.</p></li>
-          <li class="reveal"><h3>Nachweis</h3><p>Ist alles in Ordnung, stellen wir den SiNa aus. Eine Kopie geht an die Netzbetreiberin.</p></li>
-        </ol>
-        <p class="control-cta reveal"><a href="mailto:elektro-anliker@bluewin.ch?subject=Anfrage%20Sicherheitskontrolle%20(SiNa)">Kontrolle anfragen</a></p>
-      </div>
+  <section class="team wrap" id="betrieb" aria-labelledby="betrieb-titel">
+    <div class="sec-head">
+      <h2 id="betrieb-titel" class="sec-title reveal">Vater und Sohn</h2>
+      <p class="sec-count label reveal">Familienbetrieb</p>
     </div>
-  </section>
-
-  <section class="family wrap" id="familie" aria-labelledby="familie-titel">
-    <h2 id="familie-titel" class="big reveal">Vater &amp; Sohn</h2>
-    <div class="family-grid">
-      <figure class="portrait portrait-a reveal">
-        <img src="img/peter-anliker.webp" width="939" height="625" alt="Porträt von Peter Anliker" loading="lazy" decoding="async">
-        <figcaption><strong>Peter Anliker</strong> Fachhochschullehrer an der STFW für Elektrotechnik, Magnetismus und Fachzeichnen. Er bringt seine langjährige Erfahrung aus der Praxis in den Betrieb ein.</figcaption>
+    <div class="team-grid">
+      <figure class="person person-a">
+        <div class="frame"><img src="img/peter-anliker.webp" width="939" height="625" alt="Porträt von Peter Anliker" loading="lazy" decoding="async"></div>
+        <figcaption class="reveal">
+          <strong>Peter Anliker</strong>
+          <span>Fachhochschullehrer an der STFW für Elektrotechnik, Magnetismus und Fachzeichnen. Er bringt seine langjährige Erfahrung aus der Praxis in den Betrieb ein.</span>
+        </figcaption>
       </figure>
-      <figure class="portrait portrait-b reveal">
-        <img src="img/andreas-anliker.webp" width="939" height="1028" alt="Andreas Anliker bei einer Arbeit im Freien" loading="lazy" decoding="async">
-        <figcaption><strong>Andreas Anliker</strong> Tritt in die Fussstapfen seines Vaters und bringt frischen Wind und neue Technologien in den Betrieb.</figcaption>
+      <figure class="person person-b">
+        <div class="frame"><img src="img/andreas-anliker.webp" width="939" height="1028" alt="Andreas Anliker bei einer Arbeit im Freien" loading="lazy" decoding="async"></div>
+        <figcaption class="reveal">
+          <strong>Andreas Anliker</strong>
+          <span>Tritt in die Fussstapfen seines Vaters und bringt frischen Wind und neue Technologien in den Betrieb.</span>
+        </figcaption>
       </figure>
+      <blockquote class="quote reveal">
+        <p>«Elektrische Anlagen werden nicht im eigentlichen Sinne gewartet. Sie funktionieren unauffällig über viele Jahre – vorausgesetzt, Planung und Ausführung kommen aus sachkundiger Hand.»</p>
+      </blockquote>
     </div>
   </section>
 
-  <section class="reach" id="kontakt" aria-labelledby="kontakt-titel">
+  <section class="contact" id="kontakt" aria-labelledby="kontakt-titel">
     <div class="wrap">
-      <h2 id="kontakt-titel" class="reach-label reveal">Kontakt, rund um die Uhr</h2>
-      <a class="reach-tel reveal" href="tel:+41443213462">044 321 34 62</a>
-      <div class="places">
-        <a class="place reveal" href="https://www.google.com/maps/search/?api=1&amp;query=D%C3%BCbendorfstrasse%20312%2C%208051%20Z%C3%BCrich" rel="noopener noreferrer" target="_blank">
-          <span class="place-map"><img src="img/karte-zuerich.webp" width="1000" height="640" alt="Kartenausschnitt Zürich-Schwamendingen mit dem Standort Dübendorfstrasse 312" loading="lazy" decoding="async"><span class="pin" aria-hidden="true"></span></span>
-          <span class="place-text"><strong>Zürich</strong> Dübendorfstrasse 312, 8051 Zürich<span class="place-go">In Google Maps öffnen</span></span>
-        </a>
-        <a class="place reveal" href="https://www.google.com/maps/search/?api=1&amp;query=Steig%202%2C%208416%20Flaach" rel="noopener noreferrer" target="_blank">
-          <span class="place-map"><img src="img/karte-flaach.webp" width="1000" height="640" alt="Kartenausschnitt Flaach mit dem Standort Steig 2" loading="lazy" decoding="async"><span class="pin" aria-hidden="true"></span></span>
-          <span class="place-text"><strong>Flaach</strong> Steig 2, 8416 Flaach<span class="place-go">In Google Maps öffnen</span></span>
-        </a>
+      <div class="sec-head">
+        <h2 id="kontakt-titel" class="sec-title reveal">Kontakt</h2>
+        <p class="sec-count label reveal">Rund um die Uhr</p>
       </div>
-      <p class="reach-mail reveal"><strong>Schriftlich</strong> <a href="mailto:elektro-anliker@bluewin.ch">elektro-anliker@bluewin.ch</a> · Fax 044 321 34 64</p>
+      <div class="contact-grid">
+        <div class="contact-main reveal">
+          <p class="label">Telefon, 24-Stunden-Service</p>
+          <a class="contact-big" href="tel:+41443213462">044 321 34 62</a>
+          <p class="label">E-Mail</p>
+          <a class="contact-mail" href="mailto:elektro-anliker@bluewin.ch">elektro-anliker@bluewin.ch</a>
+          <p class="contact-fax">Fax 044 321 34 64</p>
+        </div>
+        <div class="places">
+          <a class="place reveal" href="https://www.google.com/maps/search/?api=1&amp;query=D%C3%BCbendorfstrasse%20312%2C%208051%20Z%C3%BCrich" rel="noopener noreferrer" target="_blank">
+            <span class="place-map"><img src="img/karte-zuerich.webp" width="1000" height="640" alt="Kartenausschnitt Zürich-Schwamendingen mit dem Standort Dübendorfstrasse 312" loading="lazy" decoding="async"><span class="pin" aria-hidden="true"></span></span>
+            <span class="place-text"><span class="label">Zürich</span><span>Dübendorfstrasse 312, 8051 Zürich</span><span class="place-go">Route planen <span aria-hidden="true">→</span></span></span>
+          </a>
+          <a class="place reveal" href="https://www.google.com/maps/search/?api=1&amp;query=Steig%202%2C%208416%20Flaach" rel="noopener noreferrer" target="_blank">
+            <span class="place-map"><img src="img/karte-flaach.webp" width="1000" height="640" alt="Kartenausschnitt Flaach mit dem Standort Steig 2" loading="lazy" decoding="async"><span class="pin" aria-hidden="true"></span></span>
+            <span class="place-text"><span class="label">Flaach</span><span>Steig 2, 8416 Flaach</span><span class="place-go">Route planen <span aria-hidden="true">→</span></span></span>
+          </a>
+        </div>
+      </div>
       <p class="map-credit">Kartendaten © <a href="https://www.openstreetmap.org/copyright" rel="noopener noreferrer" target="_blank">OpenStreetMap-Mitwirkende</a></p>
     </div>
   </section>
@@ -165,10 +207,10 @@
 </main>
 
 <footer class="foot wrap">
-  <p>© Elektro Peter Anliker AG</p>
+  <p>Elektro Peter Anliker AG · Dübendorfstrasse 312 · 8051 Zürich</p>
   <nav aria-label="Rechtliches"><a href="impressum.html">Impressum</a> <a href="datenschutz.html">Datenschutz</a></nav>
 </footer>
 
-<a class="callbar" href="tel:+41443213462">Anrufen 044 321 34 62</a>
+<a class="callbar" href="tel:+41443213462">Anrufen · 044 321 34 62</a>
 </body>
 </html>
