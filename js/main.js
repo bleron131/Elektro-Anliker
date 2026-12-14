@@ -137,20 +137,27 @@
   }, { passive: true });
   onScroll();
 
-  /* ---------- Leistungen: aufklappen ---------- */
-  var heads = Array.prototype.slice.call(document.querySelectorAll('.item-head'));
-  heads.forEach(function (btn, i) {
-    var body = document.getElementById(btn.getAttribute('aria-controls'));
-    if (!body) return;
-    var open = i === 0;
-    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
-    body.hidden = !open;
-    btn.addEventListener('click', function () {
-      var now = btn.getAttribute('aria-expanded') !== 'true';
-      btn.setAttribute('aria-expanded', now ? 'true' : 'false');
-      body.hidden = !now;
+  /* ---------- Leistungen: Liste links zeigt den aktuellen Bereich ---------- */
+  var spyLinks = Array.prototype.slice.call(document.querySelectorAll('[data-spy]'));
+  if (spyLinks.length && 'IntersectionObserver' in window) {
+    var setActive = function (id) {
+      spyLinks.forEach(function (a) {
+        var on = a.getAttribute('data-spy') === id;
+        a.classList.toggle('on', on);
+        if (on) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current');
+      });
+    };
+    setActive(spyLinks[0].getAttribute('data-spy'));
+    var spyWatch = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) setActive(entry.target.id);
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    spyLinks.forEach(function (a) {
+      var target = document.getElementById(a.getAttribute('data-spy'));
+      if (target) spyWatch.observe(target);
     });
-  });
+  }
 
   /* ---------- Prüfung: Schritte schalten ein ---------- */
   var steps = document.querySelectorAll('.step');

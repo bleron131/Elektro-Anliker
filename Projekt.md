@@ -23,7 +23,7 @@ Version 1 wirkte zu sehr nach KI-Template (Riesentitel mit Farbpunkt, nummeriert
 Inspiration: Emendor (https://www.awwwards.com/sites/emendor), Schweizer Architektur-Websites auf Awwwards (https://www.awwwards.com/inspiration_search/architecture/). Eigenständig umgesetzt:
 - Hero-Titel baut sich Wort für Wort auf, das Kabelfoto zoomt beim Scrollen leicht
 - Betriebstext «leuchtet» beim Scrollen Wort für Wort auf, wie Strom, der fliesst
-- Leistungen als grosse Index-Zeilen zum Aufklappen, gelbe Leitung beim Hover
+- Leistungen als Verzeichnis: links laufen die vier Bereiche gross mit und zeigen beim Scrollen den aktuellen, rechts steht alles offen (kein Aufklappen)
 - Prüfung dunkel: Frage bleibt stehen, die drei Schritte schalten beim Scrollen ein
 - Porträts mit Vorhang-Enthüllung
 - Kontakt dunkel mit Live-Uhrzeit Zürich und grosser Nummer
