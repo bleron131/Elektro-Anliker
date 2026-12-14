@@ -11,7 +11,6 @@
   if (head && hero && 'IntersectionObserver' in window) {
     var heroWatch = new IntersectionObserver(function (entries) {
       var visible = entries[0].isIntersecting;
-      head.classList.toggle('is-solid', !visible);
       if (callbar) callbar.classList.toggle('is-hidden', visible);
     }, { rootMargin: '-72px 0px 0px 0px' });
     heroWatch.observe(hero);
@@ -58,9 +57,121 @@
         closeMenu();
       }
     });
-    window.matchMedia('(min-width: 960px)').addEventListener('change', function (e) {
+    window.matchMedia('(min-width: 900px)').addEventListener('change', function (e) {
       if (e.matches) closeMenu();
     });
+  }
+
+
+  /* ---------- Wörter einzeln setzen (nur Textknoten, kein innerHTML) ---------- */
+  function splitWords(el, masked) {
+    var count = 0;
+    var walk = function (node) {
+      Array.prototype.slice.call(node.childNodes).forEach(function (child) {
+        if (child.nodeType === 3) {
+          var parts = child.textContent.split(/(\s+)/);
+          var frag = document.createDocumentFragment();
+          parts.forEach(function (part) {
+            if (!part) return;
+            if (/^\s+$/.test(part)) { frag.appendChild(document.createTextNode(' ')); return; }
+            var w = document.createElement('span');
+            w.className = 'w';
+            w.textContent = part;
+            w.style.setProperty('--i', count++);
+            if (masked) {
+              var m = document.createElement('span');
+              m.className = 'mask';
+              m.appendChild(w);
+              frag.appendChild(m);
+            } else {
+              frag.appendChild(w);
+            }
+          });
+          node.replaceChild(frag, child);
+        } else if (child.nodeType === 1 && child.tagName !== 'BR') {
+          walk(child);
+        }
+      });
+    };
+    walk(el);
+  }
+
+  var heroTitle = document.querySelector('.hero h1');
+  if (heroTitle && !reduce.matches) {
+    heroTitle.setAttribute('aria-label', heroTitle.textContent.replace(/­/g, ''));
+    splitWords(heroTitle, true);
+    Array.prototype.forEach.call(heroTitle.querySelectorAll('.mask'), function (m) { m.setAttribute('aria-hidden', 'true'); });
+  }
+
+  /* ---------- Text leuchtet beim Scrollen auf, wie Strom, der fliesst ---------- */
+  var lit = document.querySelector('[data-lit]');
+  var litWords = [];
+  if (lit && !reduce.matches) {
+    splitWords(lit, false);
+    litWords = Array.prototype.slice.call(lit.querySelectorAll('.w'));
+  }
+
+  /* ---------- Hero leicht vergrössern beim Scrollen ---------- */
+  var heroImg = document.querySelector('.hero-img');
+  var plate = document.querySelector('.hero-plate');
+  var ticking = false;
+  function onScroll() {
+    ticking = false;
+    var vh = window.innerHeight;
+    if (head && hero) head.classList.toggle('is-solid', window.scrollY > 24);
+    if (heroImg && !reduce.matches) {
+      var p = Math.min(Math.max(window.scrollY / vh, 0), 1);
+      heroImg.style.setProperty('--hs', (1 + p * 0.12).toFixed(4));
+      if (plate) plate.style.setProperty('--hy', (p * -40).toFixed(1) + 'px');
+    }
+    if (litWords.length) {
+      var r = lit.getBoundingClientRect();
+      var start = vh * 0.85, end = vh * 0.35;
+      var prog = Math.min(Math.max((start - r.top) / (start - end + r.height * 0.6), 0), 1);
+      var n = Math.round(prog * litWords.length);
+      litWords.forEach(function (w, i) { w.classList.toggle('on', i < n); });
+    }
+  }
+  window.addEventListener('scroll', function () {
+    if (!ticking) { ticking = true; window.requestAnimationFrame(onScroll); }
+  }, { passive: true });
+  onScroll();
+
+  /* ---------- Leistungen: aufklappen ---------- */
+  var heads = Array.prototype.slice.call(document.querySelectorAll('.item-head'));
+  heads.forEach(function (btn, i) {
+    var body = document.getElementById(btn.getAttribute('aria-controls'));
+    if (!body) return;
+    var open = i === 0;
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    body.hidden = !open;
+    btn.addEventListener('click', function () {
+      var now = btn.getAttribute('aria-expanded') !== 'true';
+      btn.setAttribute('aria-expanded', now ? 'true' : 'false');
+      body.hidden = !now;
+    });
+  });
+
+  /* ---------- Prüfung: Schritte schalten ein ---------- */
+  var steps = document.querySelectorAll('.step');
+  if ('IntersectionObserver' in window && !reduce.matches) {
+    var stepWatch = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) entry.target.classList.add('on');
+      });
+    }, { rootMargin: '0px 0px -40% 0px' });
+    steps.forEach(function (el) { stepWatch.observe(el); });
+  } else {
+    steps.forEach(function (el) { el.classList.add('on'); });
+  }
+
+  /* ---------- Uhrzeit in Zürich ---------- */
+  var clock = document.querySelector('[data-clock]');
+  if (clock && window.Intl) {
+    var fmt = new Intl.DateTimeFormat('de-CH', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Zurich' });
+    var tick = function () { clock.textContent = 'Zürich, ' + fmt.format(new Date()) + ' Uhr – wir sind erreichbar'; };
+    tick();
+    setInterval(tick, 20000);
   }
 
   /* ---------- Einblenden beim Scrollen ---------- */
