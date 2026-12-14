@@ -48,7 +48,7 @@
         var p = Math.min(y / h, 1);
         photo.style.setProperty('--hs', (1.06 - p * 0.06 + p * p * 0.1).toFixed(4));
       }
-      if (callbar) callbar.classList.toggle('is-hidden', y < h * 0.6);
+
     }
   }
   window.addEventListener('scroll', function () {

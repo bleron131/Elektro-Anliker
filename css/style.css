@@ -33,7 +33,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .wrap { padding-left: var(--pad); padding-right: var(--pad); }
 
 /* Sans-Elemente */
-.head, .menu, .big, .work-col h3, .control-steps h3, .portrait strong, .reach-label, .reach-tel, .reach-grid strong, .foot, .callbar, .hero-tel, .control-cta {
+.head, .menu, .big, .work-col h3, .control-steps h3, .portrait strong, .reach-label, .reach-tel, .reach-grid strong, .foot, .callbar, .control-cta {
   font-family: var(--cond);
 }
 
@@ -78,14 +78,6 @@ button { font: inherit; color: inherit; cursor: pointer; }
   font-size: var(--fit, min(28vw, 40svh)); white-space: nowrap; }
 .hero-letters { display: inline-block; }
 .hero-letters .l { display: inline-block; transform: translateY(40%); opacity: 0; animation: up 1s var(--ease) forwards; animation-delay: calc(.15s + var(--i) * 60ms); }
-.hero-foot { display: grid; gap: .75rem; margin-top: clamp(1rem, 2.5vw, 1.75rem); padding-top: 1rem; border-top: 1px solid rgba(236, 235, 229, .3); }
-.hero-foot p:first-child { font-size: clamp(1.15rem, 2vw, 1.6rem); line-height: 1.3; max-width: 30rem; }
-.hero-foot em { color: var(--lime); }
-.hero-tel { font-size: 1rem; color: #cfc9d6; }
-.hero-tel a { color: var(--lime); font-weight: 600; font-size: 1.35rem; text-decoration: none; margin-left: .4rem; }
-@media (min-width: 900px) {
-  .hero-foot { grid-template-columns: 1fr auto; align-items: end; }
-}
 @keyframes up { from { transform: translateY(40%); opacity: 0; } to { transform: none; opacity: 1; } }
 
 /* ---------- Eröffnung ---------- */
