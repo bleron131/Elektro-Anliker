@@ -9,7 +9,7 @@
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Impressum · Elektro Peter Anliker AG</title>
 <meta name="description" content="Impressum der Elektro Peter Anliker AG, Zürich und Flaach.">
-<meta name="theme-color" content="#1a1620">
+<meta name="theme-color" content="#f4f3ef">
 <link rel="icon" href="data:,">
 <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/style.css">
@@ -21,17 +21,13 @@
 
 <header class="site-head" id="kopf">
   <div class="head-row">
-    <a class="logo" href="index.html" aria-label="Elektro Peter Anliker AG, zur Startseite">
-      <svg class="logo-mark" aria-hidden="true" viewBox="0 0 40 24" width="40" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"><path d="M1 16h11M29 16h10M12 16 27 6"/><circle cx="12" cy="16" r="2.2" fill="currentColor" stroke="none"/><circle cx="29" cy="16" r="2.2" fill="currentColor" stroke="none"/></svg>
-      <span class="logo-text"><span class="logo-small">Elektro</span><span class="logo-big">Anliker</span></span>
-    </a>
+    <a class="logo" href="index.html">Elektro Peter Anliker AG</a>
     <nav class="nav" aria-label="Hauptnavigation">
       <a href="index.html#leistungen">Leistungen</a>
       <a href="index.html#pruefung">Prüfungen</a>
       <a href="index.html#team">Über uns</a>
       <a href="index.html#kontakt">Kontakt</a>
     </nav>
-    <a class="head-call" href="tel:+41443213462"><span class="mono">24 h</span> 044 321 34 62</a>
     <button class="menu-open" type="button" aria-controls="menu" aria-expanded="false" hidden>Menü</button>
   </div>
 </header>
@@ -39,62 +35,64 @@
 <dialog class="menu" id="menu" aria-label="Menü">
   <div class="menu-inner">
     <div class="menu-top">
-      <span class="mono">Elektro Peter Anliker AG</span>
+      <span class="logo">Elektro Peter Anliker AG</span>
       <button class="menu-close" type="button">Schliessen</button>
     </div>
     <nav aria-label="Menü">
-      <a href="index.html#leistungen"><span class="mono">-F1</span>Leistungen</a>
-      <a href="index.html#pruefung"><span class="mono">-F2</span>Prüfungen</a>
-      <a href="index.html#team"><span class="mono">-F3</span>Über uns</a>
-      <a href="index.html#kontakt"><span class="mono">-F4</span>Kontakt</a>
+      <a href="index.html#leistungen">Leistungen</a>
+      <a href="index.html#pruefung">Prüfungen</a>
+      <a href="index.html#team">Über uns</a>
+      <a href="index.html#kontakt">Kontakt</a>
     </nav>
-    <a class="menu-call" href="tel:+41443213462"><span class="mono">24-Stunden-Service</span>044 321 34 62</a>
+    <p class="menu-call">24-Stunden-Service<br><a href="tel:+41443213462">044 321 34 62</a></p>
   </div>
 </dialog>
 
 <main id="inhalt">
-  <article class="legal wrap">
-    <header>
-      <p class="label mono">Rechtliches</p>
-      <h1>Impressum</h1>
-    </header>
-    <div class="legal-body">
-      <section>
-        <h2>Anbieterin</h2>
-        <p>Elektro Peter Anliker AG<br>Dübendorfstrasse 312<br>8051 Zürich<br>Schweiz</p>
-        <p>Weiterer Standort: Steig 2, 8416 Flaach</p>
-      </section>
-      <section>
-        <h2>Kontakt</h2>
-        <p>Telefon <a href="tel:+41443213462">044 321 34 62</a><br>Fax 044 321 34 64<br>E-Mail <a href="mailto:elektro-anliker@bluewin.ch">elektro-anliker@bluewin.ch</a></p>
-      </section>
-      <section>
-        <h2>Handelsregister</h2>
-        <p>Rechtsform: Aktiengesellschaft<br>Handelsregister des Kantons Zürich<br>UID: [UID ergänzen]</p>
-        <p>Vertretungsberechtigte Person(en): [ergänzen]</p>
-        <p>Mehrwertsteuernummer: [ergänzen, falls vorhanden]</p>
-      </section>
-      <section>
-        <h2>Haftungsausschluss</h2>
-        <p>Die Inhalte dieser Website werden mit Sorgfalt erstellt. Für Richtigkeit, Vollständigkeit und Aktualität wird keine Gewähr übernommen. Für Inhalte verlinkter Websites sind ausschliesslich deren Betreiber verantwortlich.</p>
-      </section>
-      <section>
-        <h2>Urheberrechte</h2>
-        <p>Texte und Bilder auf dieser Website gehören der Elektro Peter Anliker AG oder den genannten Rechteinhabern. Jede Verwendung ausserhalb dieser Website braucht eine schriftliche Zustimmung.</p>
-        <p class="mono">Bilder: Elektro Peter Anliker AG (Kabelaufnahme, Porträts Peter und Andreas Anliker)<br>Schriften: Archivo und IBM Plex Mono, SIL Open Font License</p>
-      </section>
-      <section>
-        <h2>Gestaltung</h2>
-        <p>Konzept und Gestaltung: Bleron Mustafa</p>
-      </section>
+  <div class="legal-top"><h1>Impressum</h1></div>
+  <section class="row">
+    <h2 class="row-title">Anbieterin</h2>
+    <div class="row-body">
+      <p>Elektro Peter Anliker AG<br>Dübendorfstrasse 312<br>8051 Zürich, Schweiz</p>
+      <p>Weiterer Standort: Steig 2, 8416 Flaach</p>
     </div>
-  </article>
+  </section>
+  <section class="row">
+    <h2 class="row-title">Kontakt</h2>
+    <div class="row-body">
+      <p>Telefon <a href="tel:+41443213462">044 321 34 62</a><br>Fax 044 321 34 64<br>E-Mail <a href="mailto:elektro-anliker@bluewin.ch">elektro-anliker@bluewin.ch</a></p>
+    </div>
+  </section>
+  <section class="row">
+    <h2 class="row-title">Handelsregister</h2>
+    <div class="row-body">
+      <p>Aktiengesellschaft, Handelsregister des Kantons Zürich<br>UID: [UID ergänzen]<br>Vertretungsberechtigt: [Namen ergänzen]<br>MWST-Nummer: [ergänzen, falls vorhanden]</p>
+    </div>
+  </section>
+  <section class="row">
+    <h2 class="row-title">Haftung</h2>
+    <div class="row-body">
+      <p>Die Inhalte dieser Website werden mit Sorgfalt erstellt. Für Richtigkeit, Vollständigkeit und Aktualität wird keine Gewähr übernommen. Für Inhalte verlinkter Websites sind deren Betreiber verantwortlich.</p>
+    </div>
+  </section>
+  <section class="row">
+    <h2 class="row-title">Urheberrechte</h2>
+    <div class="row-body">
+      <p>Texte und Bilder gehören der Elektro Peter Anliker AG oder den jeweiligen Rechteinhabern. Eine Verwendung ausserhalb dieser Website braucht eine schriftliche Zustimmung.</p>
+      <p class="small">Schrift: Archivo, SIL Open Font License</p>
+    </div>
+  </section>
+  <section class="row">
+    <h2 class="row-title">Gestaltung</h2>
+    <div class="row-body">
+      <p>Bleron Mustafa</p>
+    </div>
+  </section>
 </main>
 
 <footer class="site-foot">
-  <div class="wrap foot-row">
-    <p class="foot-name">Elektro Peter Anliker AG</p>
-    <p class="mono"><span class="nowrap">Dübendorfstrasse 312, 8051 Zürich</span> &nbsp;·&nbsp; <span class="nowrap">Steig 2, 8416 Flaach</span></p>
+  <div class="foot-row">
+    <p>Elektro Peter Anliker AG, Dübendorfstrasse 312, 8051 Zürich</p>
     <nav class="foot-links" aria-label="Rechtliches">
       <a href="impressum.html">Impressum</a>
       <a href="datenschutz.html">Datenschutz</a>

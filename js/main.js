@@ -63,46 +63,8 @@
     });
   }
 
-  /* ---------- Verteiler: Leistungen als Register (Tabs) ---------- */
-  var rail = document.querySelector('.rail');
-  if (rail) {
-    var tabs = Array.prototype.slice.call(rail.querySelectorAll('[role="tab"]'));
-    var panels = tabs.map(function (tab) {
-      return document.getElementById(tab.getAttribute('aria-controls'));
-    });
-    rail.hidden = false;
-
-    var select = function (index, focus) {
-      tabs.forEach(function (tab, i) {
-        var on = i === index;
-        tab.setAttribute('aria-selected', on ? 'true' : 'false');
-        tab.tabIndex = on ? 0 : -1;
-        panels[i].hidden = !on;
-      });
-      if (focus) tabs[index].focus();
-    };
-
-    panels.forEach(function (panel) { panel.tabIndex = 0; });
-    select(0, false);
-
-    tabs.forEach(function (tab, i) {
-      tab.addEventListener('click', function () { select(i, false); });
-      tab.addEventListener('keydown', function (event) {
-        var next = null;
-        if (event.key === 'ArrowRight' || event.key === 'ArrowDown') next = (i + 1) % tabs.length;
-        if (event.key === 'ArrowLeft' || event.key === 'ArrowUp') next = (i - 1 + tabs.length) % tabs.length;
-        if (event.key === 'Home') next = 0;
-        if (event.key === 'End') next = tabs.length - 1;
-        if (next !== null) {
-          event.preventDefault();
-          select(next, true);
-        }
-      });
-    });
-  }
-
   /* ---------- Einblenden beim Scrollen ---------- */
-  var items = document.querySelectorAll('.reveal, .circuit, .band');
+  var items = document.querySelectorAll('.fade');
   if ('IntersectionObserver' in window && !reduce.matches) {
     var seen = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {

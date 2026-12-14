@@ -37,7 +37,8 @@ Nie anbieten, persönlich vorbeizukommen.
 - **Was:** Elektriker, Vater (Peter, Lehrer STFW) und Sohn (Andreas). Starkstrom, Telefon, EDV, TV/Multimedia, periodische Sicherheitskontrollen (SiNa nach NIV)
 - **Zielgruppe:** Hausbesitzer und Verwaltungen (SiNa-Aufforderung der Netzbetreiberin), Private und Gewerbe mit Installationsbedarf
 - **Seiten:** One-Pager (Hero, Betrieb, Leistungen, Prüfung, Über uns, Kontakt) + Impressum + Datenschutz
-- **Design:** Konzept «Verteiler / Elektroschema». Farben aus dem eigenen Kabelfoto: Ink #1A1620, Papier #F1F0EA, Kabelgelb #DCE23A. Schriften Archivo (variabel, breite Schnitte) + IBM Plex Mono, lokal
+- **Design:** Ruhiges Schweizer Raster wie eine gedruckte Firmenbroschüre (Abschnittstitel links, Text rechts, feine Linien). Echte Texte der alten Seite, Zitate von Peter und Andreas. Farben: Ink #1B1820, Papier #F4F3EF, Kabelgelb #D9DF3C nur für die Nummer im Hero. Schrift: nur Archivo (normale Breite), lokal
+- **Feedback:** Version 1 (Riesentitel, Mono-Nummern-Labels, Neongelb, Schalter-Gag) wirkte «zu sehr nach KI» – solche Muster vermeiden
 - **Sprache:** Deutsch (Schweiz, ss statt ß)
 - **Status:** Demo-Entwurf von Bleron Mustafa (noindex), nicht die offizielle Website
 

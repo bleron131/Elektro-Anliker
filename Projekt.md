@@ -9,14 +9,15 @@
 - Telefonnummer nur klein im Footer, nicht anklickbar
 - Gut und übernommen: Kabelfoto (Gelb/Violett) als Markenbild, die beiden Porträts, die Fachtexte zu SiNa und NIV
 
-## Konzept
-Stil: technisch, ruhig, präzise. Idee «Verteiler»: Die vier Gewerke sind als Leitungsschutzschalter (-F1 bis -F4) auf einer Hutschiene gezeichnet; ein Klick legt den Hebel um und zeigt den Bereich. Die Prüfung ist als Stromkreis mit drei Knoten dargestellt, die Kontrollperioden (1/5/10/20 Jahre) als Massstab. Peter Anliker unterrichtet Fachzeichnen, daher die Sprache des Elektroschemas.
+## Konzept (Version 2)
+Version 1 wirkte zu sehr nach KI-Template (Riesentitel mit Farbpunkt, nummerierte Mono-Labels, Slogans im Stil «X. Y.», Neongelb überall, Riesenzahlen). Version 2 ist ruhig und wie eine gedruckte Firmenbroschüre aufgebaut:
 
-- Farben aus dem eigenen Kabelfoto: Ink #1A1620, Papier #F1F0EA, Kabelgelb #DCE23A, Grau #58535F
-- Schriften: Archivo (variabel, breite Schnitte für Titel, normal für Text) und IBM Plex Mono für Bezeichnungen
-  - https://fontsource.org/fonts/archivo · https://fontsource.org/fonts/ibm-plex-mono (SIL OFL, Lizenzen in `fonts/`)
-- Hero: Kabelfoto bildschirmfüllend, ein Titel «Sauber verdrahtet.», 24-h-Nummer als einzige Handlung
-- Handy: Anrufleiste unten, sobald der Hero verlassen ist
+- Schweizer Raster: Abschnittstitel klein links, Inhalt rechts, feine Linien als Gliederung
+- Hero: das Kabelfoto in seinen echten Farben, ohne Grauschleier; Titel und 24-h-Nummer auf einer dunklen Fläche unten
+- Texte möglichst nah am Original, Peter und Andreas sprechen in ihren eigenen Worten
+- Farben: Ink #1B1820, Papier #F4F3EF, Grau #5D5963, Kabelgelb #D9DF3C nur für die Nummer im Hero
+- Schrift: nur Archivo, normale Breite, Gewichte 400–600 (https://fontsource.org/fonts/archivo, SIL OFL, Lizenz in `fonts/`)
+- Handy: dunkle Anrufleiste unten, sobald der Hero verlassen ist
 
 ## Dateien
 `index.html`, `impressum.html`, `datenschutz.html`, `css/style.css`, `js/boot.js`, `js/main.js`, `fonts/`, `img/`, `_headers` (Netlify), `.htaccess` (Apache).
