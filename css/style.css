@@ -33,6 +33,9 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .wrap { padding-left: var(--pad); padding-right: var(--pad); }
 
 /* Sans-Elemente */
+.head, .menu, .big, .work-col h3, .control-steps h3, .portrait strong, .reach-label, .reach-tel, .foot, .callbar, .control-cta {
+  font-family: var(--cond);
+}
 
 /* ---------- Kopf ---------- */
 .head {
