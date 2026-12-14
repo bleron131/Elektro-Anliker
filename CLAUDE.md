@@ -32,7 +32,14 @@ Nie anbieten, persönlich vorbeizukommen.
 
 ## Kunde
 
-_(noch nicht ausgefüllt)_
+- **Firma:** Elektro Peter Anliker AG, Dübendorfstrasse 312, 8051 Zürich, und Steig 2, 8416 Flaach (CH)
+- **Kontakt:** Tel. 044 321 34 62 (24-Stunden-Service), Fax 044 321 34 64, elektro-anliker@bluewin.ch
+- **Was:** Elektriker, Vater (Peter, Lehrer STFW) und Sohn (Andreas). Starkstrom, Telefon, EDV, TV/Multimedia, periodische Sicherheitskontrollen (SiNa nach NIV)
+- **Zielgruppe:** Hausbesitzer und Verwaltungen (SiNa-Aufforderung der Netzbetreiberin), Private und Gewerbe mit Installationsbedarf
+- **Seiten:** One-Pager (Hero, Betrieb, Leistungen, Prüfung, Über uns, Kontakt) + Impressum + Datenschutz
+- **Design:** Konzept «Verteiler / Elektroschema». Farben aus dem eigenen Kabelfoto: Ink #1A1620, Papier #F1F0EA, Kabelgelb #DCE23A. Schriften Archivo (variabel, breite Schnitte) + IBM Plex Mono, lokal
+- **Sprache:** Deutsch (Schweiz, ss statt ß)
+- **Status:** Demo-Entwurf von Bleron Mustafa (noindex), nicht die offizielle Website
 
 ## Neues Kunden-Repo erstellen (gilt nur in der Vorlage `kunden-website-vorlage`)
 
