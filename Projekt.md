@@ -34,3 +34,11 @@ Alle Bilder stammen von der bestehenden Website, nur für die Präsentation des 
 
 ## Offene Platzhalter
 UID, vertretungsberechtigte Person, MWST-Nummer (Impressum); Hosting-Anbieter und Log-Frist (Datenschutz).
+
+### Karten (Kontakt)
+- `img/karte-zuerich.webp`, `img/karte-flaach.webp`: aus Kacheln von OpenStreetMap zusammengesetzt (Zoom 16). Kartendaten © OpenStreetMap-Mitwirkende, Lizenz ODbL, https://www.openstreetmap.org/copyright. Die Bilder liegen lokal; ein Klick öffnet Google Maps (nur ein Link, kein Einbau).
+
+### Änderungen
+- Leistungen: alle vier Spalten auf einer Linie (Titel, Text, Liste jeweils auf gleicher Höhe).
+- Mehr Licht: Hintergrund #F7F6F1, Sicherheitskontrolle auf Kabelgelb, Porträts in Farbe.
+
