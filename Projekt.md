@@ -9,25 +9,18 @@
 - Telefonnummer nur klein im Footer, nicht anklickbar
 - Gut und übernommen: Kabelfoto (Gelb/Violett) als Markenbild, die beiden Porträts, die Fachtexte zu SiNa und NIV
 
-## Konzept (Version 2)
-Version 1 wirkte zu sehr nach KI-Template (Riesentitel mit Farbpunkt, nummerierte Mono-Labels, Slogans im Stil «X. Y.», Neongelb überall, Riesenzahlen). Version 2 ist ruhig und wie eine gedruckte Firmenbroschüre aufgebaut:
+## Konzept (Version 4, «Kabelbeschriftung»)
+Frühere Versionen: V1 zu sehr KI-Template, V2 zu ruhig, V3 mit Aufklapp-Liste, die nach KI aussah. V4 ist eine neue Richtung:
 
-- Schweizer Raster: Abschnittstitel klein links, Inhalt rechts, feine Linien als Gliederung
-- Hero: das Kabelfoto in seinen echten Farben, ohne Grauschleier; Titel und 24-h-Nummer auf einer dunklen Fläche unten
-- Texte möglichst nah am Original, Peter und Andreas sprechen in ihren eigenen Worten
-- Farben: Ink #1B1820, Papier #F4F3EF, Grau #5D5963, Kabelgelb #D9DF3C nur für die Nummer im Hero
-- Schrift: nur Archivo, normale Breite, Gewichte 400–600 (https://fontsource.org/fonts/archivo, SIL OFL, Lizenz in `fonts/`)
-- Handy: dunkle Anrufleiste unten, sobald der Hero verlassen ist
-
-## Version 3: mehr Wirkung
-Inspiration: Emendor (https://www.awwwards.com/sites/emendor), Schweizer Architektur-Websites auf Awwwards (https://www.awwwards.com/inspiration_search/architecture/). Eigenständig umgesetzt:
-- Hero-Titel baut sich Wort für Wort auf, das Kabelfoto zoomt beim Scrollen leicht
-- Betriebstext «leuchtet» beim Scrollen Wort für Wort auf, wie Strom, der fliesst
-- Leistungen als Verzeichnis: links laufen die vier Bereiche gross mit und zeigen beim Scrollen den aktuellen, rechts steht alles offen (kein Aufklappen)
-- Prüfung dunkel: Frage bleibt stehen, die drei Schritte schalten beim Scrollen ein
-- Porträts mit Vorhang-Enthüllung
-- Kontakt dunkel mit Live-Uhrzeit Zürich und grosser Nummer
-- Zweites Kabelbild entfernt
+- Farben aus dem Kabelfoto: Violett #2C1F3D als Hauptfarbe, Hellgrau #ECEBE5, Text #1D1726, Grau #5F5868, Kabelgelb #D9DF3C nur als Akzent
+- Schriften: Archivo sehr schmal, fett, in Grossbuchstaben für Titel (wie die Aufschrift auf einem Kabel); Newsreader (Serif) für den Fliesstext
+  - https://fontsource.org/fonts/archivo · https://fontsource.org/fonts/newsreader (SIL OFL, Lizenzen in `fonts/`)
+- Hero: Foto oben, violettes Band unten mit «ANLIKER» über die volle Breite; die Buchstaben kommen einzeln hoch
+- Leistungen als versetztes Verzeichnis in vier Spalten
+- Sicherheitskontrolle auf Violett mit grossem «SiNa» in Gelb
+- Schwarz-weisse Porträts, farbig beim Darüberfahren
+- Telefonnummer als grösstes Element im Kontakt; Anrufleiste auf dem Handy
+- Abweichung vom Masterprompt: Navigation auf hellem Balken statt transparent, weil sie über dem dunklen Kabel unlesbar war
 
 ## Dateien
 `index.html`, `impressum.html`, `datenschutz.html`, `css/style.css`, `js/boot.js`, `js/main.js`, `fonts/`, `img/`, `_headers` (Netlify), `.htaccess` (Apache).
