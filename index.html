@@ -9,189 +9,163 @@
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Elektro Peter Anliker AG · Elektriker in Zürich und Flaach</title>
 <meta name="description" content="Starkstrom, Telefon, EDV und TV sowie periodische Sicherheitskontrollen nach NIV. Elektro Peter Anliker AG in Zürich und Flaach, 24-Stunden-Service 044 321 34 62.">
-<meta name="theme-color" content="#f4f3ef">
+<meta name="theme-color" content="#2c1f3d">
 <link rel="icon" href="data:,">
 <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/style.css">
 <script src="js/boot.js"></script>
 <script src="js/main.js" defer></script>
 </head>
-<body class="home">
+<body>
 <a class="skip" href="#inhalt">Zum Inhalt springen</a>
 
-<header class="site-head" id="kopf">
-  <div class="head-row">
-    <a class="logo" href="index.html">Elektro Peter Anliker AG</a>
-    <nav class="nav" aria-label="Hauptnavigation">
-      <a href="#leistungen">Leistungen</a>
-      <a href="#pruefung">Prüfungen</a>
-      <a href="#team">Über uns</a>
-      <a href="#kontakt">Kontakt</a>
-    </nav>
-    <button class="menu-open" type="button" aria-controls="menu" aria-expanded="false" hidden>Menü</button>
-  </div>
+<header class="head" id="kopf">
+  <a class="head-name" href="index.html">Elektro Peter Anliker AG</a>
+  <nav class="head-nav" aria-label="Hauptnavigation">
+    <a href="#leistungen">Leistungen</a>
+    <a href="#kontrolle">Sicherheitskontrolle</a>
+    <a href="#familie">Über uns</a>
+    <a href="#kontakt">Kontakt</a>
+  </nav>
+  <a class="head-tel" href="tel:+41443213462">044 321 34 62</a>
+  <button class="head-menu" type="button" aria-controls="menu" aria-expanded="false" hidden>Menü</button>
 </header>
 
 <dialog class="menu" id="menu" aria-label="Menü">
-  <div class="menu-inner">
-    <div class="menu-top">
-      <span class="logo">Elektro Peter Anliker AG</span>
-      <button class="menu-close" type="button">Schliessen</button>
-    </div>
+  <div class="menu-in">
+    <button class="menu-close" type="button">Schliessen</button>
     <nav aria-label="Menü">
       <a href="#leistungen">Leistungen</a>
-      <a href="#pruefung">Prüfungen</a>
-      <a href="#team">Über uns</a>
+      <a href="#kontrolle">Kontrolle</a>
+      <a href="#familie">Über uns</a>
       <a href="#kontakt">Kontakt</a>
     </nav>
-    <p class="menu-call">24-Stunden-Service<br><a href="tel:+41443213462">044 321 34 62</a></p>
+    <a class="menu-tel" href="tel:+41443213462">044 321 34 62</a>
   </div>
 </dialog>
 
 <main id="inhalt">
 
   <section class="hero" aria-labelledby="titel">
-    <picture class="hero-img">
-      <source media="(max-width: 700px)" srcset="img/hero-mobil.webp" width="700" height="996">
-      <img src="img/hero-1500.webp" srcset="img/hero-1000.webp 1000w, img/hero-1500.webp 1500w" sizes="100vw" width="1500" height="996" alt="Gelbe und violett-schwarze Elektrokabel, ineinander verschlungen" fetchpriority="high">
-    </picture>
-    <div class="hero-plate">
-      <div class="hero-plate-inner">
-        <h1 id="titel">Elektroinstallationen und Sicherheits&shy;kontrollen in Zürich und Flaach</h1>
-        <p class="hero-call">24-Stunden-Service<br><a href="tel:+41443213462">044 321 34 62</a></p>
+    <div class="hero-photo">
+      <picture>
+        <source media="(max-width: 700px)" srcset="img/hero-mobil.webp" width="700" height="996">
+        <img src="img/hero-1500.webp" srcset="img/hero-1000.webp 1000w, img/hero-1500.webp 1500w" sizes="100vw" width="1500" height="996" alt="Gelbe und violett-schwarze Elektrokabel, ineinander verschlungen" fetchpriority="high">
+      </picture>
+    </div>
+    <div class="hero-band">
+      <h1 id="titel" class="hero-word"><span class="visually-hidden">Elektro Peter </span><span class="hero-letters" aria-hidden="true">Anliker</span><span class="visually-hidden"> AG, Elektriker in Zürich und Flaach</span></h1>
+      <div class="hero-foot">
+        <p>Elektroinstallationen, Telefon, EDV und <em>Sicherheitskontrollen</em> – in Zürich und Flaach.</p>
+        <p class="hero-tel">Tag und Nacht <a href="tel:+41443213462">044 321 34 62</a></p>
       </div>
     </div>
   </section>
 
-  <section class="row intro" aria-labelledby="betrieb-titel">
-    <h2 id="betrieb-titel" class="row-title">Betrieb</h2>
-    <div class="row-body">
-      <p class="lead lit" data-lit>Beratung, Projektierung und Ausführung von Starkstrom- und Schwachstrom&shy;installationen, EDV-Verkabelung und Gebäudesystemen. Dazu Unterhalt und Service – und seit 20 Jahren Sicherheitskontrollen bei Gebäuden aller Art.</p>
-      <p class="intro-note fade">Wir arbeiten in Wohnhäusern, Büros, Gewerbe- und Industriebauten, im Neubau wie im Umbau, auch in denkmalgeschützten Räumen.</p>
-    </div>
+  <section class="opening wrap" aria-label="Betrieb">
+    <p class="opening-text reveal">Ein Familienbetrieb, Vater und Sohn. Wir beraten, planen und installieren – vom einzelnen Schalter bis zum Anschluss der Industriemaschine. Und wir prüfen, ob Ihre Anlage sicher ist.</p>
+    <blockquote class="opening-quote reveal">
+      <p>«Elektrische Anlagen werden nicht im eigentlichen Sinne gewartet. Sie funktionieren unauffällig über viele Jahre – vorausgesetzt, Planung und Ausführung kommen aus sachkundiger Hand.»</p>
+      <footer>Aus Erfahrung</footer>
+    </blockquote>
   </section>
 
-  <section class="services" id="leistungen" aria-labelledby="leistungen-titel">
-    <div class="services-grid">
-      <div class="services-side">
-        <h2 id="leistungen-titel" class="row-title">Leistungen</h2>
-        <ul class="spy" aria-label="Leistungsbereiche">
-          <li><a href="#l-starkstrom" data-spy="l-starkstrom">Starkstrom</a></li>
-          <li><a href="#l-telefon" data-spy="l-telefon">Telefon</a></li>
-          <li><a href="#l-edv" data-spy="l-edv">EDV</a></li>
-          <li><a href="#l-tv" data-spy="l-tv">TV und Multimedia</a></li>
+  <section class="work wrap" id="leistungen" aria-labelledby="leistungen-titel">
+    <h2 id="leistungen-titel" class="big reveal">Leistungen</h2>
+    <div class="work-table">
+      <div class="work-col reveal">
+        <h3>Starkstrom</h3>
+        <p>Licht-, Kraft- und Wärmeinstallationen in Wohn-, Gewerbe- und Industriebauten. Neubau, Umbau, auch denkmalgeschützte Räume.</p>
+        <ul>
+          <li>Service und Unterhalt</li>
+          <li>Rohr- und Kabelverlegung</li>
+          <li>Sicherungsverteilungen</li>
+          <li>Schaltanlagen</li>
+          <li>Maschinen- und Geräteanschlüsse</li>
+          <li>Kontrollen nach NIV</li>
         </ul>
-        <p class="services-intro">Vier Bereiche, ein Ansprechpartner.<br>Anfragen per <a href="mailto:elektro-anliker@bluewin.ch">E-Mail</a> oder <a class="nowrap" href="tel:+41443213462">044 321 34 62</a>.</p>
       </div>
-      <div class="services-main">
-      <article class="svc fade" id="l-starkstrom" aria-labelledby="h-starkstrom">
-        <h3 id="h-starkstrom" class="svc-title">Starkstrom</h3>
-        <p class="svc-meta">Licht, Kraft, Wärme · Um- und Neubau</p>
-        <p class="svc-text">Von Schalter und Steckdose bis zur anspruchsvollen Haustechnik: Licht-, Kraft- und Wärmeinstallationen sowie Gebäudeverkabelungen in Wohn-, Gewerbe- und Industriebauten. Auch in denkmalgeschützten Räumen.</p>
-        <ul class="svc-list"><li>Service und Unterhalt</li><li>Um- und Neubauten</li><li>Rohr- und Kabelverlegung in Decken, Wänden, Böden</li><li>Sicherungsverteilungen und Schaltanlagen</li><li>Anschluss von Industriemaschinen und Haushaltgeräten</li><li>Installationen und Kontrollen nach NIV</li></ul>
-      </article>
-      <article class="svc fade" id="l-telefon" aria-labelledby="h-telefon">
-        <h3 id="h-telefon" class="svc-title">Telefon</h3>
-        <p class="svc-meta">Telefonanlagen · Notruf · Türsprechstellen</p>
-        <p class="svc-text">Die interne Telefonanlage verbindet alle Arbeitsplätze – mit schnurlosen Geräten, Türsprechstelle, Warteschlaufe und Voicemail. Für Unternehmen und Privathaushalte, von der Beratung bis zur Wartung.</p>
-        <ul class="svc-list"><li>Verkauf und Beratung</li><li>Telefonanlagen</li><li>Notrufanlagen</li><li>Planung, Realisierung und Wartung</li></ul>
-      </article>
-      <article class="svc fade" id="l-edv" aria-labelledby="h-edv">
-        <h3 id="h-edv" class="svc-title">EDV</h3>
-        <p class="svc-meta">Netzwerk · Verkabelung · Rack</p>
-        <p class="svc-text">Strukturierte Verkabelung als Grundlage für ein Netzwerk, das auch die Anforderungen der nächsten zehn bis fünfzehn Jahre abdeckt. Gute Planung, solide Produkte, saubere Installation.</p>
-        <ul class="svc-list"><li>Planung und Installation von EDV-Vernetzungen</li><li>Rackaufschaltungen</li><li>Erweiterung bestehender Verkabelung</li><li>Überprüfung und Reparatur</li></ul>
-      </article>
-      <article class="svc fade" id="l-tv" aria-labelledby="h-tv">
-        <h3 id="h-tv" class="svc-title">TV und Multimedia</h3>
-        <p class="svc-meta">Kabel-TV · Sat-TV · Audio · Beamer</p>
-        <p class="svc-text">Bei der TV-Installation wird jede einzelne Steckdose gemessen, damit das Bild sauber und klar ist.</p>
-        <ul class="svc-list"><li>Kabel- und Sat-TV</li><li>Audio</li><li>Beamer und Projektion</li><li>TV-Installationen</li></ul>
-      </article>
+      <div class="work-col reveal">
+        <h3>Telefon</h3>
+        <p>Telefonanlagen für Unternehmen und Privathaushalte: schnurlose Geräte, Türsprechstelle, Warteschlaufe, Voicemail.</p>
+        <ul>
+          <li>Verkauf und Beratung</li>
+          <li>Telefonanlagen</li>
+          <li>Notrufanlagen</li>
+          <li>Wartung</li>
+        </ul>
       </div>
-    </div>
-  </section>
-
-  <section class="check" id="pruefung" aria-labelledby="pruefung-titel">
-    <div class="check-grid">
-      <div class="check-side">
-        <p class="check-kicker">Periodische Sicherheitskontrolle nach NIV</p>
-        <h2 id="pruefung-titel" class="check-title">Die Netzbetreiberin will einen Sicherheits&shy;nachweis?</h2>
-        <p class="check-lead">Wir führen die Kontrolle in Ihrem Auftrag durch – seit 20 Jahren, bei Gebäuden aller Art.</p>
-        <a class="btn btn-light" href="mailto:elektro-anliker@bluewin.ch?subject=Anfrage%20Sicherheitskontrolle%20(SiNa)">Kontrolle anfragen</a>
+      <div class="work-col reveal">
+        <h3>EDV</h3>
+        <p>Strukturierte Verkabelung mit Reserven für die nächsten zehn bis fünfzehn Jahre.</p>
+        <ul>
+          <li>Planung und Installation</li>
+          <li>Rackaufschaltungen</li>
+          <li>Erweiterung und Umrüstung</li>
+          <li>Prüfung und Reparatur</li>
+        </ul>
       </div>
-      <ol class="flow">
-        <li class="step"><span class="step-dot" aria-hidden="true"></span><h3>Kontrolle vor Ort</h3><p>Die bestehende elektrische Anlage wird geprüft. Wie oft, hängt von Zweck und Nutzung des Gebäudes ab: alle 1, 5, 10 oder 20 Jahre.</p></li>
-        <li class="step"><span class="step-dot" aria-hidden="true"></span><h3>Mängelprotokoll</h3><p>Stellen wir Mängel fest, erhalten Sie ein Protokoll zur Weitergabe an Ihren Elektroinstallateur.</p></li>
-        <li class="step"><span class="step-dot" aria-hidden="true"></span><h3>Sicherheitsnachweis</h3><p>Ist die Anlage mängelfrei oder sind die Mängel behoben, stellen wir den SiNa aus und senden der Netzbetreiberin eine Kopie.</p></li>
-      </ol>
-    </div>
-    <div class="check-notes">
-      <div class="fade">
-        <h3>Die rechtlichen Vorgaben</h3>
-        <p>Alle elektrischen Gebäudeinstallationen unterliegen einer gesetzlichen Kontrollpflicht. Prüfen dürfen nur unabhängige Kontrollorgane mit Bewilligung des Eidgenössischen Starkstrominspektorates (ESTI).</p>
-      </div>
-      <div class="fade">
-        <h3>Aus Erfahrung</h3>
-        <p>Elektrische Anlagen funktionieren meist über viele Jahre unauffällig. Die Alterung der Materialien ist aber nicht ohne Weiteres zu erkennen. Die Kontrolle schützt vor Schäden an Geräten und Gebäuden und vor Haftungsansprüchen Dritter.</p>
+      <div class="work-col reveal">
+        <h3>TV und Multimedia</h3>
+        <p>Jede Steckdose wird gemessen – für ein sauberes, klares Bild.</p>
+        <ul>
+          <li>Kabel-TV</li>
+          <li>Sat-TV</li>
+          <li>Audio</li>
+          <li>Beamer und Projektion</li>
+        </ul>
       </div>
     </div>
   </section>
 
-  <section class="row" id="team" aria-labelledby="team-titel">
-    <h2 id="team-titel" class="row-title">Über uns</h2>
-    <div class="row-body team">
-      <figure class="person person-peter fade">
-        <div class="curtain"><img src="img/peter-anliker.webp" width="939" height="625" alt="Porträt von Peter Anliker" loading="lazy" decoding="async"></div>
-        <figcaption>
-          <h3>Peter Anliker</h3>
-          <p>«Neben meiner Tätigkeit als Fachhochschullehrer an der STFW – Elektrotechnik, Magnetismus, Fachzeichnen – biete ich Ihnen über meine Unternehmung meine langjährige Erfahrung aus der Praxis an.»</p>
-        </figcaption>
+  <section class="control" id="kontrolle" aria-labelledby="kontrolle-titel">
+    <div class="wrap">
+      <h2 id="kontrolle-titel" class="big big-light reveal">SiNa</h2>
+      <div class="control-grid">
+        <p class="control-lead reveal">Die Netzbetreiberin verlangt einen <em>Sicherheitsnachweis</em> für Ihre Elektroinstallation? Wir führen die periodische Kontrolle nach NIV durch – seit 20 Jahren, bei Gebäuden aller Art.</p>
+        <ol class="control-steps">
+          <li class="reveal"><h3>Kontrolle vor Ort</h3><p>Wir prüfen die bestehende Anlage. Je nach Zweck und Nutzung des Gebäudes ist das alle 1, 5, 10 oder 20 Jahre fällig.</p></li>
+          <li class="reveal"><h3>Mängelprotokoll</h3><p>Finden wir Mängel, erhalten Sie ein Protokoll für Ihren Elektroinstallateur.</p></li>
+          <li class="reveal"><h3>Nachweis</h3><p>Ist alles in Ordnung, stellen wir den SiNa aus. Eine Kopie geht an die Netzbetreiberin.</p></li>
+        </ol>
+        <p class="control-cta reveal"><a href="mailto:elektro-anliker@bluewin.ch?subject=Anfrage%20Sicherheitskontrolle%20(SiNa)">Kontrolle anfragen</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="family wrap" id="familie" aria-labelledby="familie-titel">
+    <h2 id="familie-titel" class="big reveal">Vater &amp; Sohn</h2>
+    <div class="family-grid">
+      <figure class="portrait portrait-a reveal">
+        <img src="img/peter-anliker.webp" width="939" height="625" alt="Porträt von Peter Anliker" loading="lazy" decoding="async">
+        <figcaption><strong>Peter Anliker</strong> Fachhochschullehrer an der STFW für Elektrotechnik, Magnetismus und Fachzeichnen. Er bringt seine langjährige Erfahrung aus der Praxis in den Betrieb ein.</figcaption>
       </figure>
-      <figure class="person person-andreas fade">
-        <div class="curtain"><img src="img/andreas-anliker.webp" width="939" height="1028" alt="Andreas Anliker bei einer Arbeit im Freien" loading="lazy" decoding="async"></div>
-        <figcaption>
-          <h3>Andreas Anliker</h3>
-          <p>«Ich trete in die Fussstapfen meines Vaters und bringe frischen Wind und neue Technologien in die Elektro Peter Anliker AG.»</p>
-        </figcaption>
+      <figure class="portrait portrait-b reveal">
+        <img src="img/andreas-anliker.webp" width="939" height="1028" alt="Andreas Anliker bei einer Arbeit im Freien" loading="lazy" decoding="async">
+        <figcaption><strong>Andreas Anliker</strong> Tritt in die Fussstapfen seines Vaters und bringt frischen Wind und neue Technologien in den Betrieb.</figcaption>
       </figure>
     </div>
   </section>
 
-  <section class="contact" id="kontakt" aria-labelledby="kontakt-titel">
-    <div class="contact-inner">
-      <h2 id="kontakt-titel" class="contact-title fade">Strom weg? Rufen Sie an.</h2>
-      <p class="clock fade" data-clock>24-Stunden-Service, Tag und Nacht</p>
-      <a class="contact-phone fade" href="tel:+41443213462">044 321 34 62</a>
-      <dl class="addresses fade">
-        <div>
-          <dt>Zürich</dt>
-          <dd>Dübendorfstrasse 312<br>8051 Zürich<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=D%C3%BCbendorfstrasse%20312%2C%208051%20Z%C3%BCrich" rel="noopener noreferrer" target="_blank">Route planen<span class="visually-hidden"> nach Zürich, öffnet Google Maps</span></a></dd>
-        </div>
-        <div>
-          <dt>Flaach</dt>
-          <dd>Steig 2<br>8416 Flaach<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Steig%202%2C%208416%20Flaach" rel="noopener noreferrer" target="_blank">Route planen<span class="visually-hidden"> nach Flaach, öffnet Google Maps</span></a></dd>
-        </div>
-        <div>
-          <dt>Schriftlich</dt>
-          <dd><a href="mailto:elektro-anliker@bluewin.ch">elektro-anliker@bluewin.ch</a><br>Fax 044 321 34 64</dd>
-        </div>
-      </dl>
+  <section class="reach" id="kontakt" aria-labelledby="kontakt-titel">
+    <div class="wrap">
+      <h2 id="kontakt-titel" class="reach-label reveal">Kontakt, rund um die Uhr</h2>
+      <a class="reach-tel reveal" href="tel:+41443213462">044 321 34 62</a>
+      <div class="reach-grid reveal">
+        <p><strong>Zürich</strong><br>Dübendorfstrasse 312<br>8051 Zürich<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=D%C3%BCbendorfstrasse%20312%2C%208051%20Z%C3%BCrich" rel="noopener noreferrer" target="_blank">Route planen<span class="visually-hidden"> nach Zürich, öffnet Google Maps</span></a></p>
+        <p><strong>Flaach</strong><br>Steig 2<br>8416 Flaach<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Steig%202%2C%208416%20Flaach" rel="noopener noreferrer" target="_blank">Route planen<span class="visually-hidden"> nach Flaach, öffnet Google Maps</span></a></p>
+        <p><strong>Schriftlich</strong><br><a href="mailto:elektro-anliker@bluewin.ch">elektro-anliker@bluewin.ch</a><br>Fax 044 321 34 64</p>
+      </div>
     </div>
   </section>
 
 </main>
 
-<footer class="site-foot">
-  <div class="foot-row">
-    <p>Elektro Peter Anliker AG, Dübendorfstrasse 312, 8051 Zürich</p>
-    <nav class="foot-links" aria-label="Rechtliches">
-      <a href="impressum.html">Impressum</a>
-      <a href="datenschutz.html">Datenschutz</a>
-    </nav>
-  </div>
+<footer class="foot wrap">
+  <p>© Elektro Peter Anliker AG</p>
+  <nav aria-label="Rechtliches"><a href="impressum.html">Impressum</a> <a href="datenschutz.html">Datenschutz</a></nav>
 </footer>
 
-<a class="callbar" href="tel:+41443213462">Anrufen · 044 321 34 62</a>
+<a class="callbar" href="tel:+41443213462">Anrufen 044 321 34 62</a>
 </body>
 </html>

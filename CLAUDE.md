@@ -41,8 +41,8 @@ Nie anbieten, persönlich vorbeizukommen.
 - **Was:** Elektriker, Vater (Peter, Lehrer STFW) und Sohn (Andreas). Starkstrom, Telefon, EDV, TV/Multimedia, periodische Sicherheitskontrollen (SiNa nach NIV)
 - **Zielgruppe:** Hausbesitzer und Verwaltungen (SiNa-Aufforderung der Netzbetreiberin), Private und Gewerbe mit Installationsbedarf
 - **Seiten:** One-Pager (Hero, Betrieb, Leistungen, Prüfung, Über uns, Kontakt) + Impressum + Datenschutz
-- **Design:** Ruhiges Schweizer Raster wie eine gedruckte Firmenbroschüre (Abschnittstitel links, Text rechts, feine Linien). Echte Texte der alten Seite, Zitate von Peter und Andreas. Farben: Ink #1B1820, Papier #F4F3EF, Kabelgelb #D9DF3C nur für die Nummer im Hero. Schrift: nur Archivo (normale Breite), lokal
-- **Feedback:** Version 1 (Riesentitel, Mono-Nummern-Labels, Neongelb, Schalter-Gag) wirkte «zu sehr nach KI» – solche Muster vermeiden
+- **Design (V4, «Kabelbeschriftung»):** Violett vom Kabel #2C1F3D als Hauptfarbe, Hellgrau #ECEBE5, Text #1D1726, Kabelgelb #D9DF3C nur als Akzent. Titel in Archivo sehr schmal, fett, Grossbuchstaben; Fliesstext Newsreader (Serif). Hero: Foto oben, violettes Band mit «ANLIKER» über die volle Breite. Beides lokal
+- **Feedback:** V1 (Riesentitel mit Farbpunkt, Mono-Nummern-Labels, Neongelb, Schalter-Gag) wirkte zu sehr nach KI; Aufklapp-Liste mit Plus-Zeichen ebenfalls. Solche Muster vermeiden
 - **Sprache:** Deutsch (Schweiz, ss statt ß)
 - **Status:** Demo-Entwurf von Bleron Mustafa (noindex), nicht die offizielle Website
 
