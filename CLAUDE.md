@@ -25,6 +25,10 @@ Trag die Antworten dann unten unter „Kunde“ ein, damit spätere Chats sie ke
   Deployment, Tests, SEO, Formulare). Prüfe damit, ob es einen passenden, gut bewerteten
   Skill gibt, und schlag ihn dem Nutzer vor, statt alles von Grund auf selbst zu bauen.
 
+## Arbeitsweise
+
+Jede Änderung sofort committen und auf den Arbeits-Branch pushen, ohne nachzufragen. Die ZIP-Datei jeweils neu erstellen und mitcommitten.
+
 ## E-Mail an Betriebe
 
 Für Anfragen an Betriebe immer `vorlage-email.md` verwenden und nur wenig anpassen.
